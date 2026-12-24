@@ -502,7 +502,7 @@ int main(){
          iniS+=2;
          printf("\n");
         }
-    iniS=9;
+    iniS=2*n-2;
     for(int i=0;i<n;i++){
         
             //stars
@@ -522,4 +522,82 @@ int main(){
         }
         
     }
-        
+
+/*
+*       *
+**     ** 
+***   ***
+**** ****
+*********
+**** ****
+***   ***
+**     **
+*       *
+
+*/
+#include<stdio.h>
+int main(){
+    int n;
+    int stars;
+    printf("Entera number:");
+    scanf("%d",&n);
+    int spaces=2*n-2;
+    for(int i=1;i<2*n-1;i++){
+       if(i <= n) {
+    stars = i;
+} else {
+    stars = 2*n-i;
+}
+        //star
+        for(int j=1;j<=stars;j++){
+            printf("*");
+        }
+        //space
+        for(int j=1;j<=spaces;j++){
+            printf(" ");
+        }
+        //star
+         for(int j=1;j<=stars;j++){
+            printf("*");
+        }
+        printf("\n");
+        if(i<n){
+         spaces-=2;
+        }else{
+        spaces+=2;
+        }
+    }
+}        
+
+/*
+*****
+*   *
+*   *
+*****
+
+*/
+
+#include<stdio.h>
+
+int main() {
+    int n;
+
+    printf("Enter a number: ");
+    scanf("%d", &n);
+
+    for(int i = 0; i < n; i++) {
+
+        for(int j = 0; j < n; j++) {
+
+            if(i == 0 || j == 0 || i == n-1 || j == n-1) {
+                printf("*");
+            } else {
+                printf(" ");
+            }
+        }
+
+        printf("\n");
+    }
+
+    return 0;
+}
